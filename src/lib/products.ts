@@ -366,9 +366,225 @@ export const THE_PRODUCT_03: Product = {
   ]
 };
 
+export const THE_PRODUCT_04: Product = {
+  id: "the-product-04",
+  slug: "mini-scelleur-thermique-magnetique-rechargeable-2-en-1",
+  name: "Mini Scelleur & Coupeur Thermique 2-en-1 Magnétique Rechargeable",
+  subtitle: "The Product #04 • Accessoires Malins • L'accessoire hermétique instantané toujours à portée de main.",
+  badge: "⭐ THE PRODUCT #04 • ACCESSOIRES MALINS • TENDANCE TIKTOK",
+  rating: 4.9,
+  reviews_count: 1980,
+  sales_count: "3 800+ exemplaires vendus",
+  currency: "EUR",
+  price_cents: 990,
+  compare_price_cents: 2490,
+  in_stock: true,
+  image_url: "/the-product/images/the-product-04-main.jpg",
+  images: [
+    "/the-product/images/the-product-04-main.jpg",
+    "/the-product/images/the-product-04-02.jpg"
+  ],
+  video_hook_title: "Ne jetez plus jamais vos paquets entamés et dites adieu aux pinces en plastique encombrantes.",
+  highlights: [
+    "Double Fonction 2-en-1 : Scellage thermique à chaud d'un côté, lame rétractable de découpe sécurisée de l'autre.",
+    "Fermeture hermétique sous vide : Préserve la fraîcheur et le croustillant des aliments sans aucune fuite d'air ni d'eau.",
+    "Base magnétique intégrée : Se colle sur le réfrigérateur pour être immédiatement accessible en cuisine.",
+    "Batterie lithium rechargeable USB-C : Écologique et économique, fini l'achat répétitif de piles jetables."
+  ],
+  features: [
+    {
+      icon: "🔥",
+      title: "Scellage Thermique Instantané",
+      desc: "Chauffe en moins de 3 secondes pour fusionner et sceller hermétiquement sachets de chips, céréales, snacks, café ou sachets de congélation."
+    },
+    {
+      icon: "✂️",
+      title: "Lame Découpeuse Sécurisée",
+      desc: "Lame rétractable ultra-affûtée pour ouvrir proprement n'importe quel emballage sans risque de coupure ni besoin de ciseaux."
+    },
+    {
+      icon: "🧲",
+      title: "Aimant Puissant pour Frigo",
+      desc: "Son dos magnétique se colle sur la porte de votre réfrigérateur ou de votre micro-ondes : impossible de le perdre au fond d'un tiroir."
+    },
+    {
+      icon: "🔋",
+      title: "Recharge Rapide USB Type-C",
+      desc: "Batterie lithium intégrée offrant plusieurs semaines d'autonomie pour un scellage quotidien, rechargeable avec votre chargeur habituel."
+    }
+  ],
+  specs: [
+    { label: "Fonctions", value: "Scelleuse thermique à chaud + Cutter de précision rétractable" },
+    { label: "Compatibilité Sachets", value: "PP, PE, PVC, sachets aluminium, sachets sous vide (épaisseur 0,1 à 0,3 mm)" },
+    { label: "Fixation", value: "Bandeau magnétique néodyme pour fixation réfrigérateur" },
+    { label: "Batterie & Recharge", value: "Lithium 400 mAh rechargeable via USB Type-C (câble inclus)" },
+    { label: "Dimensions & Poids", value: "9,5 x 4 x 3,5 cm • 68 g ultra-léger et nomade" },
+    { label: "Sécurité", value: "Verrouillage rotatif de sécurité anti-déclenchement accidentel" }
+  ],
+  offers: [
+    {
+      id: "solo",
+      name: "1 Scelleur Magnétique Solo",
+      badge: "Offre Découverte",
+      popular: false,
+      quantity: 1,
+      price_cents: 990,
+      compare_price_cents: 2490,
+      savings_text: "Économisez 15,00 € (-60%)"
+    },
+    {
+      id: "duo",
+      name: "Pack Duo (2 Scelleurs)",
+      badge: "LE PLUS DEMANDÉ (1 Cuisine + 1 Voiture / Bureau)",
+      popular: true,
+      quantity: 2,
+      price_cents: 1690,
+      compare_price_cents: 4980,
+      savings_text: "Économisez 32,90 € • 8,45 € / unité"
+    },
+    {
+      id: "trio",
+      name: "Pack Trio Famille (3 Scelleurs)",
+      badge: "MEILLEUR PRIX UNITAIRE",
+      popular: false,
+      quantity: 3,
+      price_cents: 2290,
+      compare_price_cents: 7470,
+      savings_text: "Économisez 51,80 € • 7,63 € / unité"
+    }
+  ],
+  variants: [
+    { id: "blanc", name: "Blanc Pur Minimaliste", color_code: "#f8fafc" },
+    { id: "noir", name: "Noir Carbone", color_code: "#1e293b" }
+  ],
+  faqs: [
+    {
+      q: "Quels types de sachets peut-on sceller ?",
+      a: "Il fonctionne parfaitement sur tous les sachets plastiques alimentaires du quotidien : paquets de chips, sachets de congélation, emballages de biscuits, sachets de bonbons, café et pâtes."
+    },
+    {
+      q: "Faut-il attendre qu'il préchauffe ?",
+      a: "Non, le module thermique céramique monte en température en moins de 3 secondes dès la pression sur le levier."
+    },
+    {
+      q: "La lame est-elle dangereuse pour les enfants ?",
+      a: "Non, la lame est rétractable et protégée par un ergot de sécurité. Elle ne s'active que lorsque vous appuyez fermement sur la glissière dédiée."
+    }
+  ]
+};
+
+export const THE_PRODUCT_05: Product = {
+  id: "the-product-05",
+  slug: "mini-souffleur-depoussiereur-turbo-haute-pression-130000-rpm",
+  name: "Mini Souffleur Dépoussiéreur Turbo Haute Pression 130 000 RPM",
+  subtitle: "The Product #05 • Accessoires Malins • Le souffle supersonique compact qui remplace tous les aérosols jetables.",
+  badge: "⭐ THE PRODUCT #05 • ACCESSOIRES MALINS • TENDANCE TIKTOK",
+  rating: 4.95,
+  reviews_count: 3150,
+  sales_count: "5 400+ exemplaires vendus",
+  currency: "EUR",
+  price_cents: 2490,
+  compare_price_cents: 5990,
+  in_stock: true,
+  image_url: "/the-product/images/the-product-05-main.jpg",
+  images: [
+    "/the-product/images/the-product-05-main.jpg",
+    "/the-product/images/the-product-05-02.jpg"
+  ],
+  video_hook_title: "Ce mini jet de poche souffle plus fort qu'un compresseur d'atelier et tient dans votre main.",
+  highlights: [
+    "Moteur Brushless 130 000 tr/min : Vitesse de souffle phénoménale jusqu'à 52 m/s pour pulvériser la poussière tenace.",
+    "Polyvalence totale : Nettoyage d'électronique, grilles d'aération auto, séchage carrosserie, allumage barbecue et matelas gonflables.",
+    "100% Écologique et Économique : Remplace à vie les bombes à air comprimé chimiques jetables et coûteuses.",
+    "Batterie Lithium 3 000 mAh USB-C : Jusqu'à 4h d'utilisation avec variateur de vitesse progressif à la gâchette."
+  ],
+  features: [
+    {
+      icon: "🌪️",
+      title: "Puissance Sonique 130 000 RPM",
+      desc: "Équipé d'une turbine d'aviation et d'un moteur sans balais (Brushless) générant une pression d'air phénoménale capable de décoller les saletés les plus incrustées."
+    },
+    {
+      icon: "🌱",
+      title: "Zéro Déchet & Zéro Aérosol",
+      desc: "Fini d'acheter des bombes d'air comprimé qui crachent du liquide froid et se vident en 5 minutes. Un investissement unique et inusable."
+    },
+    {
+      icon: "🚗",
+      title: "Indispensable Auto & High-Tech",
+      desc: "Déloge les miettes des claviers, désembue les rétroviseurs, chasse l'eau des interstices de carrosserie et dépoussière les consoles de jeu en quelques secondes."
+    },
+    {
+      icon: "⚡",
+      title: "Variateur & Recharge Type-C",
+      desc: "Ajustez la puissance au millimètre grâce au variateur progressif. Rechargeable rapidement via n'importe quel port ou chargeur USB-C."
+    }
+  ],
+  specs: [
+    { label: "Vitesse Moteur", value: "130 000 tours/minute (Moteur Brushless haute vitesse)" },
+    { label: "Vitesse du Vent", value: "Jusqu'à 52 m/s (pression de souffle extrême)" },
+    { label: "Batterie", value: "Double accumulateur Lithium-ion 3 000 mAh (recharge USB-C rapide)" },
+    { label: "Matériaux", value: "Alliage d'aluminium aéronautique & Coque thermo-résistante renforcée" },
+    { label: "Poids & Gabarit", value: "290 g • Format canette ultra-compact (14 x 9 x 4 cm)" },
+    { label: "Accessoires", value: "Buse magnétique haute concentration + câble de charge rapide Type-C" }
+  ],
+  offers: [
+    {
+      id: "solo",
+      name: "1 Mini Jet Turbo Solo",
+      badge: "Offre Flash",
+      popular: false,
+      quantity: 1,
+      price_cents: 2490,
+      compare_price_cents: 5990,
+      savings_text: "Économisez 35,00 € (-58%)"
+    },
+    {
+      id: "pack-pro",
+      name: "Pack Pro (+ Kit 3 Buses Précision & Brosse)",
+      badge: "LE PLUS DEMANDÉ",
+      popular: true,
+      quantity: 1,
+      price_cents: 2990,
+      compare_price_cents: 7990,
+      savings_text: "Économisez 50,00 € • Kit embouts complet inclus"
+    },
+    {
+      id: "duo",
+      name: "Pack Duo (2 Turbos : 1 Maison + 1 Auto)",
+      badge: "MEILLEUR PACK RENTABLE",
+      popular: false,
+      quantity: 2,
+      price_cents: 4490,
+      compare_price_cents: 11980,
+      savings_text: "Économisez 74,90 € • 22,45 € / unité"
+    }
+  ],
+  variants: [
+    { id: "noir-titanium", name: "Noir Titane & Anneau Métallique", color_code: "#0f172a" },
+    { id: "gris-sideral", name: "Gris Sidéral Mat", color_code: "#475569" }
+  ],
+  faqs: [
+    {
+      q: "Est-ce sans danger pour les composants électroniques de mon PC ?",
+      a: "Absolument ! Contrairement aux bombes d'air comprimé chimiques qui projettent parfois des gaz liquides froids et conducteurs, le Mini Turbo souffle uniquement de l'air pur ambiant à sec."
+    },
+    {
+      q: "Quelle est l'autonomie de la batterie ?",
+      a: "À pleine puissance continue, l'autonomie est d'environ 15 à 20 minutes (ce qui correspond à 30 à 40 sessions de nettoyage de 30 secondes). À puissance intermédiaire, il tient jusqu'à 4 heures."
+    },
+    {
+      q: "Peut-on l'utiliser pour allumer un feu ou gonfler un matelas ?",
+      a: "Oui ! Son embout concentre le souffle pour attiser un barbecue ou une cheminée en 10 secondes sans projection, et permet de gonfler bouées et matelas rapidement."
+    }
+  ]
+};
+
 export const THE_PRODUCTS: Record<string, Product> = {
   "the-product-01": THE_PRODUCT,
   "the-product-02": THE_PRODUCT_02,
   "the-product-03": THE_PRODUCT_03,
+  "the-product-04": THE_PRODUCT_04,
+  "the-product-05": THE_PRODUCT_05,
 };
 

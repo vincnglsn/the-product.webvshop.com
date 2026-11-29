@@ -2,11 +2,11 @@
 
 import { useState } from "react";
 import Image from "next/image";
-import { THE_PRODUCT, THE_PRODUCT_02 } from "@/lib/products";
+import { THE_PRODUCT, THE_PRODUCT_02, THE_PRODUCT_03, THE_PRODUCT_04, THE_PRODUCT_05, THE_PRODUCTS } from "@/lib/products";
 
 export function ProductHero() {
-  const [selectedProductId, setSelectedProductId] = useState<"the-product-01" | "the-product-02">("the-product-02");
-  const product = selectedProductId === "the-product-02" ? THE_PRODUCT_02 : THE_PRODUCT;
+  const [selectedProductId, setSelectedProductId] = useState<string>("the-product-02");
+  const product = THE_PRODUCTS[selectedProductId] || THE_PRODUCT_02;
 
   const [selectedImage, setSelectedImage] = useState(THE_PRODUCT_02.images[0]);
   const [selectedOfferId, setSelectedOfferId] = useState("solo");
@@ -14,12 +14,12 @@ export function ProductHero() {
   const [loading, setLoading] = useState(false);
   const [errorMsg, setErrorMsg] = useState("");
 
-  const switchProduct = (id: "the-product-01" | "the-product-02") => {
+  const switchProduct = (id: string) => {
     setSelectedProductId(id);
-    const p = id === "the-product-02" ? THE_PRODUCT_02 : THE_PRODUCT;
+    const p = THE_PRODUCTS[id] || THE_PRODUCT_02;
     setSelectedImage(p.images[0]);
     setSelectedOfferId("solo");
-    setSelectedVariantId("noir");
+    setSelectedVariantId(p.variants[0]?.id || "noir");
     setErrorMsg("");
   };
 

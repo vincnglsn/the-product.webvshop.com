@@ -57,7 +57,7 @@ export async function POST(request: NextRequest) {
       phone_number_collection: { enabled: true },
       metadata: {
         site: SITE.id,
-        product: THE_PRODUCT.slug,
+        product: currentProduct.slug,
         offer: selectedOffer.id,
         variant: selectedVariant.id,
       },
