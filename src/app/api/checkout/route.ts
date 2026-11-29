@@ -18,12 +18,31 @@ export async function POST(request: NextRequest) {
   const selectedOffer = currentProduct.offers.find((o) => o.id === offerId) || currentProduct.offers[0];
   const selectedVariant = currentProduct.variants.find((v) => v.id === variantId) || currentProduct.variants[0];
 
+  // Synchronisation dynamique du prix avec le Hub Admin / Durable Object
+  let unitAmount = selectedOffer.price_cents;
+  if (offerId === "solo") {
+    try {
+      const priceRes = await fetch("https://webvshop.com/api/catalog/custom-prices", {
+        headers: { "User-Agent": "TheProduct-Checkout-Sync/1.0" },
+        cache: "no-store",
+      });
+      if (priceRes.ok) {
+        const pData = await priceRes.json();
+        if (pData?.prices?.[currentProduct.slug] && typeof pData.prices[currentProduct.slug] === "number") {
+          unitAmount = pData.prices[currentProduct.slug];
+        }
+      }
+    } catch {
+      // repli transparent sur selectedOffer.price_cents
+    }
+  }
+
   const lineItems = [
     {
       quantity: 1,
       price_data: {
         currency: currentProduct.currency.toLowerCase(),
-        unit_amount: selectedOffer.price_cents,
+        unit_amount: unitAmount,
         product_data: {
           name: `${currentProduct.name} — ${selectedOffer.name}`,
           description: `Variante : ${selectedVariant.name}`,
