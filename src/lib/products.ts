@@ -428,9 +428,9 @@ export const THE_PRODUCT_04: Product = {
       badge: "Offre Découverte",
       popular: false,
       quantity: 1,
-      price_cents: 990,
+      price_cents: 590,
       compare_price_cents: 2490,
-      savings_text: "Économisez 15,00 € (-60%)"
+      savings_text: "Économisez 19,00 € (-76%)"
     },
     {
       id: "duo",
@@ -535,9 +535,9 @@ export const THE_PRODUCT_05: Product = {
       badge: "Offre Flash",
       popular: false,
       quantity: 1,
-      price_cents: 2490,
+      price_cents: 1990,
       compare_price_cents: 5990,
-      savings_text: "Économisez 35,00 € (-58%)"
+      savings_text: "Économisez 40,00 € (-66%)"
     },
     {
       id: "pack-pro",
