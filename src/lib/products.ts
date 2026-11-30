@@ -580,11 +580,115 @@ export const THE_PRODUCT_05: Product = {
   ]
 };
 
+export const THE_PRODUCT_06: Product = {
+  id: "the-product-06",
+  slug: "marqueur-pointe-longue-trous-profonds-menuisier",
+  name: "Marqueur à Pointe Longue Spécial Trous Profonds (Lot 4 à 12 pcs)",
+  subtitle: "The Product #06 • Accessoires Malins • L'outil indispensable de traçage et perçage millimétré à travers les trous inaccessibles.",
+  badge: "⭐ THE PRODUCT #06 • ACCESSOIRES MALINS • TENDANCE TIKTOK",
+  rating: 4.97,
+  reviews_count: 1840,
+  sales_count: "4 200+ lots vendus",
+  currency: "EUR",
+  price_cents: 790,
+  compare_price_cents: 1990,
+  in_stock: true,
+  image_url: "/the-product/images/the-product-06-main.jpg",
+  images: [
+    "/the-product/images/the-product-06-main.jpg",
+    "/the-product/images/the-product-06-02.jpg",
+    "/the-product/images/the-product-06-03.jpg"
+  ],
+  video_hook_title: "Ne perdez plus jamais vos repères de perçage au fond d'un trou inaccessible.",
+  highlights: [
+    "Pointe fine métallique de 20 mm : Passe à travers tous les trous profonds et étroits pour marquer au millimètre près.",
+    "Encre étanche indélébile à séchage instantané : Ne bave pas et résiste aux frottements, à l'eau et à la poussière.",
+    "Polyvalence absolue multi-surfaces : Adhère sur bois, métal, béton, carrelage, verre, plastique et profilés aluminium.",
+    "Règle graduée intégrée 0 à 60 mm : Contrôlez vos profondeurs et entraxes instantanément sans sortir le mètre."
+  ],
+  features: [
+    {
+      icon: "📏",
+      title: "Nez Métal 20mm Extra-Fin",
+      desc: "La longue canule en acier inoxydable robuste traverse les profilés, étagères, goulottes et équerres sans se tordre ni s'écraser."
+    },
+    {
+      icon: "💧",
+      title: "Encre Permanente & Étanche",
+      desc: "Formule spéciale séchant en 2 secondes, résistante aux projections d'eau, d'huile et d'intempéries sur chantiers."
+    },
+    {
+      icon: "📐",
+      title: "Graduation Règle 6 cm",
+      desc: "Le corps du marqueur intègre une règle millimétrée de précision pour vérifier immédiatement l'épaisseur ou la profondeur de perçage."
+    },
+    {
+      icon: "🎯",
+      title: "Haute Visibilité Multi-Matériaux",
+      desc: "Marquage net et visible sur les surfaces sombres ou claires (bois, fer, inox, brique, tuyaux PVC et faïence)."
+    }
+  ],
+  specs: [
+    { label: "Longueur de la Pointe", value: "20 mm (Pointe fine métallique ultra-résistante de 1,5 mm)" },
+    { label: "Type d'Encre", value: "Encre permanente indélébile, étanche et anti-bavure" },
+    { label: "Surfaces Compatibles", value: "Bois brut & verni, métal, carrelage, béton, verre, plastique, cuir" },
+    { label: "Graduation", value: "Règle millimétrée gravée de 0 à 60 mm sur le corps" },
+    { label: "Capuchon", value: "Capuchon à clip étanche avec repère couleur anti-dessèchement" }
+  ],
+  offers: [
+    {
+      id: "solo",
+      name: "1 Lot Découverte (4 Marqueurs : Noir, Rouge, Bleu, Vert)",
+      badge: "Offre Flash",
+      popular: false,
+      quantity: 4,
+      price_cents: 790,
+      compare_price_cents: 1990,
+      savings_text: "Économisez 12,00 € (-60%)"
+    },
+    {
+      id: "pack-pro",
+      name: "Pack Artisan (8 Marqueurs : 2 Noirs, 2 Rouges, 2 Bleus, 2 Verts)",
+      badge: "LE PLUS DEMANDÉ",
+      popular: true,
+      quantity: 8,
+      price_cents: 1290,
+      compare_price_cents: 2990,
+      savings_text: "Économisez 17,00 € • 1,61 € / unité"
+    },
+    {
+      id: "duo",
+      name: "Coffret Chantier (12 Marqueurs Multi-Couleurs)",
+      badge: "MEILLEUR PACK RENTABLE",
+      popular: false,
+      quantity: 12,
+      price_cents: 1690,
+      compare_price_cents: 4290,
+      savings_text: "Économisez 26,00 € • 1,40 € / unité"
+    }
+  ],
+  variants: [
+    { id: "multi-couleurs", name: "Set 4 Couleurs (Noir, Rouge, Bleu, Vert)", color_code: "#2563eb" },
+    { id: "tout-noir", name: "Set Tout Noir Atelier (4 Noirs)", color_code: "#0f172a" }
+  ],
+  faqs: [
+    {
+      q: "L'encre s'efface-t-elle avec l'humidité ou la poussière de chantier ?",
+      a: "Non, il s'agit d'une encre permanente spéciale à séchage rapide, résistante aux projections d'eau et d'huile sur tout matériau."
+    },
+    {
+      q: "La pointe risque-t-elle de s'enfoncer sous la pression ?",
+      a: "La gaine en acier inoxydable protège la mèche feutre haute densité pour garantir une précision absolue même en appuyant fort."
+    }
+  ]
+};
+
 export const THE_PRODUCTS: Record<string, Product> = {
   "the-product-01": THE_PRODUCT,
   "the-product-02": THE_PRODUCT_02,
   "the-product-03": THE_PRODUCT_03,
   "the-product-04": THE_PRODUCT_04,
   "the-product-05": THE_PRODUCT_05,
+  "the-product-06": THE_PRODUCT_06,
 };
 
