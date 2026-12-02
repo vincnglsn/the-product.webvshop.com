@@ -902,6 +902,100 @@ export const THE_PRODUCT_08: Product = {
   ]
 };
 
+export const THE_PRODUCT_09: Product = {
+  id: "the-product-09",
+  slug: "ardoise-magique-lumineuse-led-tableau-acrylique",
+  name: "Ardoise Magique Lumineuse LED 30×20 cm — Tableau Acrylique + Support & 7 Feutres Fluo",
+  subtitle: "Spécial Noël • Accessoires Malins • Le tableau de dessin lumineux qui fait briller les créations sans écran.",
+  badge: "✨ SPÉCIAL NOËL • CADEAU CRÉATIF LED • SANS ÉCRAN",
+  rating: 4.96,
+  reviews_count: 2680,
+  sales_count: "5 100+ coffrets vendus",
+  currency: "EUR",
+  price_cents: 1690,
+  compare_price_cents: 3490,
+  in_stock: true,
+  image_url: "/the-product/images/the-product-09-main.jpg",
+  images: [
+    "/the-product/images/the-product-09-main.jpg",
+    "/the-product/images/the-product-09-02.jpg",
+    "/the-product/images/the-product-09-03.jpg",
+    "/the-product/images/the-product-09-04.jpg",
+    "/the-product/images/the-product-09-05.jpg"
+  ],
+  video_hook_title: "Glissez un modèle dessous, tracez aux feutres fluo… et regardez votre dessin s'illuminer comme par magie !",
+  highlights: [
+    "Tableau Acrylique Transparent 30×20 cm : Glissez n'importe quel dessin ou coloriage dessous pour apprendre à décalquer et dessiner facilement.",
+    "Éclairage LED Intégré (Alimentation USB) : Fait briller instantanément chaque trait de feutre fluo et transforme le dessin en veilleuse décorative.",
+    "Kit Complet Prêt à Offrir : Inclus 1 panneau acrylique LED 30×20 cm, 1 support pliable réglable, 7 feutres fluo effaçables et 1 chiffon microfibre.",
+    "Réutilisable à l'Infini & Zéro Écran : Un coup de chiffon suffit pour effacer et recommencer — idéal pour les enfants, le bureau ou les mémos famille."
+  ],
+  features: [
+    {
+      icon: "✨",
+      title: "Effet Néon Lumineux Instantané",
+      desc: "La barre LED intégrée diffuse une lumière douce dans la tranche acrylique et illumine chaque couleur fluo en un effet néon spectaculaire."
+    },
+    {
+      icon: "🎨",
+      title: "Apprentissage du Dessin par Transparence",
+      desc: "Posez simplement un modèle papier sous la plaque transparente : vos enfants décalquent leurs personnages et animaux préférés avec fierté."
+    },
+    {
+      icon: "🌙",
+      title: "Double Usage : Dessin & Veilleuse",
+      desc: "Une fois le dessin terminé, placez l'ardoise sur son chevalet pliable inclus pour éclairer doucement la chambre ou le bureau."
+    },
+    {
+      icon: "🧽",
+      title: "Effaçable & Réutilisable à l'Infini",
+      desc: "Fini le gaspillage de papier : essuyez simplement avec le chiffon doux fourni et créez à nouveau chaque jour."
+    }
+  ],
+  specs: [
+    { label: "Dimensions du Panneau", value: "Grand format 30 × 20 cm (épaisseur acrylique 3 mm haute clarté)" },
+    { label: "Alimentation", value: "Câble USB 5V intégré (compatible prise murale, PC ou batterie externe)" },
+    { label: "Accessoires Inclus", value: "1 panneau LED 30×20 cm + 1 support pliable + 7 feutres fluo effaçables + 1 chiffon doux" },
+    { label: "Matériaux", value: "Acrylique optique transparent résistant aux rayures + base ABS" },
+    { label: "Poids du Coffret", value: "Env. 480 g (Coffret prêt à offrir)" }
+  ],
+  offers: [
+    {
+      id: "solo",
+      name: "1 Coffret Complet Ardoise LED 30×20 cm + 7 Feutres",
+      badge: "Offre Spéciale Noël -52%",
+      popular: false,
+      quantity: 1,
+      price_cents: 1690,
+      compare_price_cents: 3490,
+      savings_text: "Économisez 18,00 €"
+    },
+    {
+      id: "duo",
+      name: "Pack Duo Fratrie (2 Coffrets Complets LED)",
+      badge: "LE PLUS POPULAIRE",
+      popular: true,
+      quantity: 2,
+      price_cents: 2990,
+      compare_price_cents: 6980,
+      savings_text: "Économisez 39,90 € • 14,95 € / coffret"
+    }
+  ],
+  variants: [
+    { id: "grand-30x20", name: "Grand Format 30×20 cm + 7 Feutres Fluo", color_code: "#f59e0b" }
+  ],
+  faqs: [
+    {
+      q: "Comment fonctionne l'alimentation de l'ardoise LED ?",
+      a: "Elle se branche simplement via son câble USB 5V sur n'importe quel chargeur de téléphone, prise USB, ordinateur ou batterie externe."
+    },
+    {
+      q: "Les feutres s'effacent-ils facilement sans laisser de traces ?",
+      a: "Oui, un passage avec le chiffon microfibre fourni (légèrement humidifié pour un nettoyage parfait) remet la plaque transparente à neuf."
+    }
+  ]
+};
+
 export const THE_PRODUCTS: Record<string, Product> = {
   "the-product-01": THE_PRODUCT,
   "the-product-02": THE_PRODUCT_02,
@@ -911,5 +1005,6 @@ export const THE_PRODUCTS: Record<string, Product> = {
   "the-product-06": THE_PRODUCT_06,
   "the-product-07": THE_PRODUCT_07,
   "the-product-08": THE_PRODUCT_08,
+  "the-product-09": THE_PRODUCT_09,
 };
 
