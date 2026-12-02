@@ -683,6 +683,116 @@ export const THE_PRODUCT_06: Product = {
   ]
 };
 
+export const THE_PRODUCT_07: Product = {
+  id: "the-product-07",
+  slug: "mug-pile-de-livres-3d-verre-vitrail",
+  name: "Mug Pile de Livres 3D Façon Vitrail — Verre Coloré Artisanal (325 ml)",
+  subtitle: "The Product #07 • Accessoires Malins • La tasse virale incontournable des amoureux de lecture et de café.",
+  badge: "⭐ THE PRODUCT #07 • ACCESSOIRES MALINS • VIRAL TIKTOK",
+  rating: 4.95,
+  reviews_count: 2450,
+  sales_count: "3 800+ exemplaires vendus",
+  currency: "EUR",
+  price_cents: 1490,
+  compare_price_cents: 2990,
+  in_stock: true,
+  image_url: "/the-product/images/the-product-07-main.jpg",
+  images: [
+    "/the-product/images/the-product-07-main.jpg",
+    "/the-product/images/the-product-07-02.jpg",
+    "/the-product/images/the-product-07-03.jpg",
+    "/the-product/images/the-product-07-04.jpg",
+    "/the-product/images/the-product-07-05.jpg"
+  ],
+  video_hook_title: "Le cadeau rêvé de tous les passionnés de lecture : buvez votre café dans une pile de livres en vitrail.",
+  highlights: [
+    "Design 3D sculpté en pile de livres : Relief texturé effet vitrail mosaïque multicolore qui capture magnifiquement la lumière.",
+    "Verre borosilicate résistant à la chaleur : Parfait pour café chaud, thé, chocolat chaud ou boissons glacées (325 ml / 11 oz).",
+    "Anse ergonomique en verre transparent : Prise en main confortable, équilibrée et agréable pour vos moments cocooning.",
+    "Idée cadeau originale & mémorable : Le présent idéal pour lecteurs, étudiants, enseignants, collègues et fêtes de fin d'année."
+  ],
+  features: [
+    {
+      icon: "📚",
+      title: "Effet Vitrail 3D Lumineux",
+      desc: "Chaque livre empilé arbore des teintes translucides vibrantes (turquoise, ambre, rubis, bleu nuit) qui s'illuminent dès qu'un rayon de soleil traverse la tasse."
+    },
+    {
+      icon: "☕",
+      title: "Verre Borosilicate 325 ml",
+      desc: "Contenance généreuse de 325 ml (11 oz) conçue pour résister aux chocs thermiques, du café brûlant du matin au thé glacé de l'après-midi."
+    },
+    {
+      icon: "✨",
+      title: "Finition Peinte & Reliefs Fins",
+      desc: "Les tranches et reliures sculptées en relief donnent l'illusion d'une véritable miniature de bibliothèque posée sur votre bureau."
+    },
+    {
+      icon: "🎁",
+      title: "Cadeau Coup de Cœur Garanti",
+      desc: "Livré dans un emballage protecteur anti-casse, prêt à offrir pour Noël, un anniversaire ou simplement sublimer votre coin lecture."
+    }
+  ],
+  specs: [
+    { label: "Contenance", value: "325 ml (11 oz) — format idéal café, latte, cappuccino ou thé" },
+    { label: "Matériau", value: "Verre borosilicate épais peint effet vitrail avec anse transparente" },
+    { label: "Design", value: "Sculpture 3D empilée façon 4 à 5 livres vintage multicolores" },
+    { label: "Résistance Thermique", value: "Boissons chaudes et froides (-20°C à +120°C)" },
+    { label: "Dimensions", value: "Hauteur ~10 cm • Diamètre ~8,5 cm • Poids ~320 g" },
+    { label: "Entretien", value: "Lavage à la main doux recommandé pour préserver l'éclat des couleurs vitrail" }
+  ],
+  offers: [
+    {
+      id: "solo",
+      name: "1 Mug Pile de Livres 3D Solo",
+      badge: "Offre Flash Découverte",
+      popular: false,
+      quantity: 1,
+      price_cents: 1490,
+      compare_price_cents: 2990,
+      savings_text: "Économisez 15,00 € (-50%)"
+    },
+    {
+      id: "duo",
+      name: "Pack Duo Lecture (2 Mugs 3D)",
+      badge: "LE PLUS POPULAIRE (1 Pour Soi + 1 Cadeau)",
+      popular: true,
+      quantity: 2,
+      price_cents: 2490,
+      compare_price_cents: 5980,
+      savings_text: "Économisez 34,90 € • 12,45 € / unité"
+    },
+    {
+      id: "trio",
+      name: "Coffret Club Lecture (3 Mugs 3D)",
+      badge: "MEILLEUR PRIX / UNITÉ",
+      popular: false,
+      quantity: 3,
+      price_cents: 3490,
+      compare_price_cents: 8970,
+      savings_text: "Économisez 54,80 € • 11,63 € / unité"
+    }
+  ],
+  variants: [
+    { id: "vitrail-classique", name: "Vitrail Multicolore Classique (Turquoise & Ambre)", color_code: "#0ea5e9" },
+    { id: "vitrail-automne", name: "Vitrail Bibliothèque Chaude (Rubis & Or)", color_code: "#d97706" }
+  ],
+  faqs: [
+    {
+      q: "Peut-on y verser du café ou du thé très chaud ?",
+      a: "Oui, le mug est fabriqué en verre borosilicate résistant à la chaleur, parfaitement adapté au café chaud, au thé, au latte et aux boissons glacées."
+    },
+    {
+      q: "Comment entretenir le mug pour conserver ses couleurs éclatantes ?",
+      a: "Un simple lavage à la main à l'eau tiède avec une éponge douce est recommandé afin de préserver durablement la brillance de la finition vitrail."
+    },
+    {
+      q: "Le mug est-il bien protégé pendant la livraison ?",
+      a: "Absolument. Chaque tasse est expédiée dans un coffret moulé anti-chocs spécialement conçu pour le transport sécurisé du verre."
+    }
+  ]
+};
+
 export const THE_PRODUCTS: Record<string, Product> = {
   "the-product-01": THE_PRODUCT,
   "the-product-02": THE_PRODUCT_02,
@@ -690,5 +800,6 @@ export const THE_PRODUCTS: Record<string, Product> = {
   "the-product-04": THE_PRODUCT_04,
   "the-product-05": THE_PRODUCT_05,
   "the-product-06": THE_PRODUCT_06,
+  "the-product-07": THE_PRODUCT_07,
 };
 
