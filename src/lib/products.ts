@@ -49,8 +49,8 @@ export const THE_PRODUCT: Product = {
   reviews_count: 3120,
   sales_count: "3 400+ commandes expédiées ce mois-ci",
   currency: "EUR",
-  price_cents: 2090,
-  compare_price_cents: 3990,
+  price_cents: 790,
+  compare_price_cents: 1990,
   in_stock: true,
   image_url: "/the-product/images/the-product-01.jpg",
   images: [
@@ -105,9 +105,9 @@ export const THE_PRODUCT: Product = {
       badge: "Offre Découverte",
       popular: false,
       quantity: 1,
-      price_cents: 2090,
-      compare_price_cents: 3990,
-      savings_text: "Économisez 19,00 €"
+      price_cents: 790,
+      compare_price_cents: 1990,
+      savings_text: "Économisez 12,00 €"
     },
     {
       id: "duo",
@@ -115,9 +115,9 @@ export const THE_PRODUCT: Product = {
       badge: "LE PLUS POPULAIRE (1 Bureau + 1 Nuit / Voyage)",
       popular: true,
       quantity: 2,
-      price_cents: 3690,
-      compare_price_cents: 7980,
-      savings_text: "Économisez 42,90 € • 18,45 € / unité"
+      price_cents: 1690,
+      compare_price_cents: 3980,
+      savings_text: "Économisez 22,90 € • 8,45 € / unité"
     },
     {
       id: "trio",
@@ -125,9 +125,9 @@ export const THE_PRODUCT: Product = {
       badge: "MEILLEURE OFFRE GLOBALE",
       popular: false,
       quantity: 3,
-      price_cents: 4990,
-      compare_price_cents: 11970,
-      savings_text: "Économisez 69,80 € • 16,63 € / unité"
+      price_cents: 2290,
+      compare_price_cents: 5970,
+      savings_text: "Économisez 36,80 € • 7,63 € / unité"
     }
   ],
   variants: [
@@ -169,8 +169,8 @@ export const THE_PRODUCT_02: Product = {
   reviews_count: 1840,
   sales_count: "2 100+ exemplaires vendus",
   currency: "EUR",
-  price_cents: 3290,
-  compare_price_cents: 6490,
+  price_cents: 1790,
+  compare_price_cents: 3990,
   in_stock: true,
   image_url: "/the-product/images/the-product-02-01.jpg",
   images: [
@@ -220,9 +220,9 @@ export const THE_PRODUCT_02: Product = {
       badge: "Offre Spéciale Lancement",
       popular: false,
       quantity: 1,
-      price_cents: 3290,
-      compare_price_cents: 6490,
-      savings_text: "Économisez 32,00 € (-49%)"
+      price_cents: 1790,
+      compare_price_cents: 3990,
+      savings_text: "Économisez 22,00 € (-55%)"
     },
     {
       id: "duo",
@@ -230,9 +230,9 @@ export const THE_PRODUCT_02: Product = {
       badge: "LE PLUS AVANTAGEUX (1 Maison + 1 Atelier)",
       popular: true,
       quantity: 2,
-      price_cents: 5790,
-      compare_price_cents: 12980,
-      savings_text: "Économisez 71,90 € • 28,95 € / unité"
+      price_cents: 2990,
+      compare_price_cents: 7980,
+      savings_text: "Économisez 49,90 € • 14,95 € / unité"
     }
   ],
   variants: [
@@ -265,8 +265,8 @@ export const THE_PRODUCT_03: Product = {
   reviews_count: 2410,
   sales_count: "4 200+ exemplaires vendus",
   currency: "EUR",
-  price_cents: 2190,
-  compare_price_cents: 3990,
+  price_cents: 790,
+  compare_price_cents: 2990,
   in_stock: true,
   image_url: "/the-product/images/the-product-03-main.jpg",
   images: [
@@ -321,9 +321,9 @@ export const THE_PRODUCT_03: Product = {
       badge: "Offre Découverte",
       popular: false,
       quantity: 1,
-      price_cents: 2190,
-      compare_price_cents: 3990,
-      savings_text: "Économisez 18,00 € (-45%)"
+      price_cents: 790,
+      compare_price_cents: 2990,
+      savings_text: "Économisez 22,00 € (-73%)"
     },
     {
       id: "duo",
@@ -331,9 +331,9 @@ export const THE_PRODUCT_03: Product = {
       badge: "LE PLUS POPULAIRE (1 Cuisine + 1 Salle de Bain)",
       popular: true,
       quantity: 2,
-      price_cents: 3890,
-      compare_price_cents: 7980,
-      savings_text: "Économisez 40,90 € • 19,45 € / unité"
+      price_cents: 1390,
+      compare_price_cents: 3980,
+      savings_text: "Économisez 25,90 € • 6,95 € / unité"
     },
     {
       id: "trio",
@@ -341,9 +341,9 @@ export const THE_PRODUCT_03: Product = {
       badge: "MEILLEURE OFFRE GLOBALE",
       popular: false,
       quantity: 3,
-      price_cents: 5290,
-      compare_price_cents: 11970,
-      savings_text: "Économisez 66,80 € • 17,63 € / unité"
+      price_cents: 1890,
+      compare_price_cents: 5970,
+      savings_text: "Économisez 40,80 € • 6,30 € / unité"
     }
   ],
   variants: [
@@ -376,8 +376,8 @@ export const THE_PRODUCT_04: Product = {
   reviews_count: 1980,
   sales_count: "3 800+ exemplaires vendus",
   currency: "EUR",
-  price_cents: 1990,
-  compare_price_cents: 3990,
+  price_cents: 990,
+  compare_price_cents: 2490,
   in_stock: true,
   image_url: "/the-product/images/the-product-04-main.jpg",
   images: [
@@ -428,9 +428,9 @@ export const THE_PRODUCT_04: Product = {
       badge: "Offre Découverte",
       popular: false,
       quantity: 1,
-      price_cents: 1990,
-      compare_price_cents: 3990,
-      savings_text: "Économisez 20,00 € (-50%)"
+      price_cents: 590,
+      compare_price_cents: 2490,
+      savings_text: "Économisez 19,00 € (-76%)"
     },
     {
       id: "duo",
@@ -438,9 +438,9 @@ export const THE_PRODUCT_04: Product = {
       badge: "LE PLUS DEMANDÉ (1 Cuisine + 1 Voiture / Bureau)",
       popular: true,
       quantity: 2,
-      price_cents: 3490,
-      compare_price_cents: 7980,
-      savings_text: "Économisez 44,90 € • 17,45 € / unité"
+      price_cents: 1690,
+      compare_price_cents: 4980,
+      savings_text: "Économisez 32,90 € • 8,45 € / unité"
     },
     {
       id: "trio",
@@ -448,9 +448,9 @@ export const THE_PRODUCT_04: Product = {
       badge: "MEILLEUR PRIX UNITAIRE",
       popular: false,
       quantity: 3,
-      price_cents: 4790,
-      compare_price_cents: 11970,
-      savings_text: "Économisez 71,80 € • 15,97 € / unité"
+      price_cents: 2290,
+      compare_price_cents: 7470,
+      savings_text: "Économisez 51,80 € • 7,63 € / unité"
     }
   ],
   variants: [
@@ -483,8 +483,8 @@ export const THE_PRODUCT_05: Product = {
   reviews_count: 3150,
   sales_count: "5 400+ exemplaires vendus",
   currency: "EUR",
-  price_cents: 3790,
-  compare_price_cents: 6990,
+  price_cents: 2490,
+  compare_price_cents: 5990,
   in_stock: true,
   image_url: "/the-product/images/the-product-05-main.jpg",
   images: [
@@ -535,9 +535,9 @@ export const THE_PRODUCT_05: Product = {
       badge: "Offre Flash",
       popular: false,
       quantity: 1,
-      price_cents: 3790,
-      compare_price_cents: 6990,
-      savings_text: "Économisez 32,00 € (-46%)"
+      price_cents: 1990,
+      compare_price_cents: 5990,
+      savings_text: "Économisez 40,00 € (-66%)"
     },
     {
       id: "pack-pro",
@@ -545,9 +545,9 @@ export const THE_PRODUCT_05: Product = {
       badge: "LE PLUS DEMANDÉ",
       popular: true,
       quantity: 1,
-      price_cents: 4490,
-      compare_price_cents: 8990,
-      savings_text: "Économisez 45,00 € • Kit embouts complet inclus"
+      price_cents: 2990,
+      compare_price_cents: 7990,
+      savings_text: "Économisez 50,00 € • Kit embouts complet inclus"
     },
     {
       id: "duo",
@@ -555,9 +555,9 @@ export const THE_PRODUCT_05: Product = {
       badge: "MEILLEUR PACK RENTABLE",
       popular: false,
       quantity: 2,
-      price_cents: 6690,
-      compare_price_cents: 13980,
-      savings_text: "Économisez 72,90 € • 33,45 € / unité"
+      price_cents: 4490,
+      compare_price_cents: 11980,
+      savings_text: "Économisez 74,90 € • 22,45 € / unité"
     }
   ],
   variants: [
@@ -590,8 +590,8 @@ export const THE_PRODUCT_06: Product = {
   reviews_count: 1840,
   sales_count: "4 200+ lots vendus",
   currency: "EUR",
-  price_cents: 1690,
-  compare_price_cents: 2990,
+  price_cents: 790,
+  compare_price_cents: 1990,
   in_stock: true,
   image_url: "/the-product/images/the-product-06-main.jpg",
   images: [
@@ -642,9 +642,9 @@ export const THE_PRODUCT_06: Product = {
       badge: "Offre Flash",
       popular: false,
       quantity: 4,
-      price_cents: 1690,
-      compare_price_cents: 2990,
-      savings_text: "Économisez 13,00 € (-43%)"
+      price_cents: 790,
+      compare_price_cents: 1990,
+      savings_text: "Économisez 12,00 € (-60%)"
     },
     {
       id: "pack-pro",
@@ -652,9 +652,9 @@ export const THE_PRODUCT_06: Product = {
       badge: "LE PLUS DEMANDÉ",
       popular: true,
       quantity: 8,
-      price_cents: 2490,
-      compare_price_cents: 4990,
-      savings_text: "Économisez 25,00 € • 3,11 € / unité"
+      price_cents: 1290,
+      compare_price_cents: 2990,
+      savings_text: "Économisez 17,00 € • 1,61 € / unité"
     },
     {
       id: "duo",
@@ -662,9 +662,9 @@ export const THE_PRODUCT_06: Product = {
       badge: "MEILLEUR PACK RENTABLE",
       popular: false,
       quantity: 12,
-      price_cents: 3190,
-      compare_price_cents: 6990,
-      savings_text: "Économisez 38,00 € • 2,66 € / unité"
+      price_cents: 1690,
+      compare_price_cents: 4290,
+      savings_text: "Économisez 26,00 € • 1,40 € / unité"
     }
   ],
   variants: [
@@ -693,8 +693,8 @@ export const THE_PRODUCT_07: Product = {
   reviews_count: 2450,
   sales_count: "3 800+ exemplaires vendus",
   currency: "EUR",
-  price_cents: 2490,
-  compare_price_cents: 4490,
+  price_cents: 1490,
+  compare_price_cents: 2990,
   in_stock: true,
   image_url: "/the-product/images/the-product-07-main.jpg",
   images: [
@@ -748,9 +748,9 @@ export const THE_PRODUCT_07: Product = {
       badge: "Offre Flash Découverte",
       popular: false,
       quantity: 1,
-      price_cents: 2490,
-      compare_price_cents: 4490,
-      savings_text: "Économisez 20,00 € (-45%)"
+      price_cents: 1490,
+      compare_price_cents: 2990,
+      savings_text: "Économisez 15,00 € (-50%)"
     },
     {
       id: "duo",
@@ -758,9 +758,9 @@ export const THE_PRODUCT_07: Product = {
       badge: "LE PLUS POPULAIRE (1 Pour Soi + 1 Cadeau)",
       popular: true,
       quantity: 2,
-      price_cents: 4390,
-      compare_price_cents: 8980,
-      savings_text: "Économisez 45,90 € • 21,95 € / unité"
+      price_cents: 2490,
+      compare_price_cents: 5980,
+      savings_text: "Économisez 34,90 € • 12,45 € / unité"
     },
     {
       id: "trio",
@@ -768,9 +768,9 @@ export const THE_PRODUCT_07: Product = {
       badge: "MEILLEUR PRIX / UNITÉ",
       popular: false,
       quantity: 3,
-      price_cents: 5990,
-      compare_price_cents: 13470,
-      savings_text: "Économisez 74,80 € • 19,97 € / unité"
+      price_cents: 3490,
+      compare_price_cents: 8970,
+      savings_text: "Économisez 54,80 € • 11,63 € / unité"
     }
   ],
   variants: [
@@ -803,8 +803,8 @@ export const THE_PRODUCT_08: Product = {
   reviews_count: 1920,
   sales_count: "4 600+ coffrets vendus",
   currency: "EUR",
-  price_cents: 1990,
-  compare_price_cents: 3490,
+  price_cents: 1190,
+  compare_price_cents: 2490,
   in_stock: true,
   image_url: "/the-product/images/the-product-08-main.jpg",
   images: [
@@ -855,12 +855,12 @@ export const THE_PRODUCT_08: Product = {
     {
       id: "solo",
       name: "1 Coffret Découverte (12 Feutres 3D)",
-      badge: "Offre Flash Noël -43%",
+      badge: "Offre Flash Noël -52%",
       popular: false,
       quantity: 1,
-      price_cents: 1990,
-      compare_price_cents: 3490,
-      savings_text: "Économisez 15,00 €"
+      price_cents: 1190,
+      compare_price_cents: 2490,
+      savings_text: "Économisez 13,00 €"
     },
     {
       id: "duo",
@@ -868,9 +868,9 @@ export const THE_PRODUCT_08: Product = {
       badge: "LE PLUS POPULAIRE (Fratrie / Cadeau)",
       popular: true,
       quantity: 2,
-      price_cents: 3490,
-      compare_price_cents: 6980,
-      savings_text: "Économisez 34,90 € • 17,45 € / coffret"
+      price_cents: 1990,
+      compare_price_cents: 4980,
+      savings_text: "Économisez 29,90 € • 9,95 € / coffret"
     },
     {
       id: "trio",
@@ -878,9 +878,9 @@ export const THE_PRODUCT_08: Product = {
       badge: "MEILLEUR PRIX / COFFRET",
       popular: false,
       quantity: 3,
-      price_cents: 4790,
-      compare_price_cents: 10470,
-      savings_text: "Économisez 56,80 € • 15,97 € / coffret"
+      price_cents: 2690,
+      compare_price_cents: 7470,
+      savings_text: "Économisez 47,80 € • 8,97 € / coffret"
     }
   ],
   variants: [
@@ -912,8 +912,8 @@ export const THE_PRODUCT_09: Product = {
   reviews_count: 2680,
   sales_count: "5 100+ coffrets vendus",
   currency: "EUR",
-  price_cents: 2390,
-  compare_price_cents: 4490,
+  price_cents: 1690,
+  compare_price_cents: 3490,
   in_stock: true,
   image_url: "/the-product/images/the-product-09-main.jpg",
   images: [
@@ -963,12 +963,12 @@ export const THE_PRODUCT_09: Product = {
     {
       id: "solo",
       name: "1 Coffret Complet Ardoise LED 30×20 cm + 7 Feutres",
-      badge: "Offre Spéciale Noël -47%",
+      badge: "Offre Spéciale Noël -52%",
       popular: false,
       quantity: 1,
-      price_cents: 2390,
-      compare_price_cents: 4490,
-      savings_text: "Économisez 21,00 €"
+      price_cents: 1690,
+      compare_price_cents: 3490,
+      savings_text: "Économisez 18,00 €"
     },
     {
       id: "duo",
@@ -976,9 +976,9 @@ export const THE_PRODUCT_09: Product = {
       badge: "LE PLUS POPULAIRE",
       popular: true,
       quantity: 2,
-      price_cents: 4190,
-      compare_price_cents: 8980,
-      savings_text: "Économisez 47,90 € • 20,95 € / coffret"
+      price_cents: 2990,
+      compare_price_cents: 6980,
+      savings_text: "Économisez 39,90 € • 14,95 € / coffret"
     }
   ],
   variants: [
@@ -1006,8 +1006,8 @@ export const THE_PRODUCT_10: Product = {
   reviews_count: 2890,
   sales_count: "6 200+ coffrets vendus",
   currency: "EUR",
-  price_cents: 2890,
-  compare_price_cents: 5490,
+  price_cents: 1990,
+  compare_price_cents: 3990,
   in_stock: true,
   image_url: "/the-product/images/the-product-10-main.jpg",
   images: [
@@ -1057,12 +1057,12 @@ export const THE_PRODUCT_10: Product = {
     {
       id: "solo",
       name: "1 Coffret Complet Stylo 3D Pointe Froide + Filaments & Pochoirs",
-      badge: "Offre Spéciale Noël -47%",
+      badge: "Offre Spéciale Noël -50%",
       popular: false,
       quantity: 1,
-      price_cents: 2890,
-      compare_price_cents: 5490,
-      savings_text: "Économisez 26,00 €"
+      price_cents: 1990,
+      compare_price_cents: 3990,
+      savings_text: "Économisez 20,00 €"
     },
     {
       id: "duo",
@@ -1070,9 +1070,9 @@ export const THE_PRODUCT_10: Product = {
       badge: "LE PLUS POPULAIRE",
       popular: true,
       quantity: 2,
-      price_cents: 4990,
-      compare_price_cents: 10980,
-      savings_text: "Économisez 59,90 € • 24,95 € / coffret"
+      price_cents: 3490,
+      compare_price_cents: 7980,
+      savings_text: "Économisez 44,90 € • 17,45 € / coffret"
     }
   ],
   variants: [
