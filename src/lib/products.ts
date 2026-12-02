@@ -996,6 +996,100 @@ export const THE_PRODUCT_09: Product = {
   ]
 };
 
+export const THE_PRODUCT_10: Product = {
+  id: "the-product-10",
+  slug: "stylo-3d-basse-temperature-pointe-froide-kit-creatif",
+  name: "Stylo 3D Basse Température « Pointe Froide » — Kit Créatif Complet (Filaments PCL & Pochoirs DIY)",
+  subtitle: "Spécial Noël • Accessoires Malins • Dessinez en volume 3D en toute sécurité grâce à la technologie basse température.",
+  badge: "🎄 SPÉCIAL NOËL • POINTE FROIDE SÉCURISÉE • KIT COMPLET",
+  rating: 4.95,
+  reviews_count: 2890,
+  sales_count: "6 200+ coffrets vendus",
+  currency: "EUR",
+  price_cents: 1990,
+  compare_price_cents: 3990,
+  in_stock: true,
+  image_url: "/the-product/images/the-product-10-main.jpg",
+  images: [
+    "/the-product/images/the-product-10-main.jpg",
+    "/the-product/images/the-product-10-02.jpg",
+    "/the-product/images/the-product-10-03.jpg",
+    "/the-product/images/the-product-10-04.jpg",
+    "/the-product/images/the-product-10-05.jpg"
+  ],
+  video_hook_title: "Le cadeau de Noël qui transforme l'imagination des enfants en véritables créations 3D sans risque de brûlure !",
+  highlights: [
+    "Technologie Basse Température « Pointe Froide » : Fonctionne avec des filaments écologiques PCL qui fondent à basse température — zéro brûlure, adapté aux enfants dès 6 ans.",
+    "Kit Créatif Prêt à l'Emploi : Inclus le stylo 3D ergonomique, câble USB 5V, bobines de filaments PCL multicolores, tapis de dessin transparent et pochoirs DIY.",
+    "Créations 3D à l'Infini : Fabriquez figurines, bagues, lunettes, sapins de Noël, animaux et décorations en relief en suivant les pochoirs ou en dessin libre.",
+    "Alternative Ludique Zéro Écran : Stimule la motricité fine, la créativité et l'imagination en famille loin des tablettes et téléphones."
+  ],
+  features: [
+    {
+      icon: "❄️",
+      title: "Pointe Basse Température Sécurisée",
+      desc: "Contrairement aux stylos 3D industriels brûlants, la buse basse température et les filaments PCL 1,75 mm refroidissent instantanément au contact."
+    },
+    {
+      icon: "🎨",
+      title: "Filaments PCL Multicolores Inclus",
+      desc: "Livré avec plusieurs bobines de couleurs vives biodégradables et sans odeur pour commencer à sculpter dès l'ouverture du coffret."
+    },
+    {
+      icon: "📐",
+      title: "Pochoirs DIY & Tapis Transparent",
+      desc: "Tracez facilement les pièces sur le tapis plastique réutilisable grâce aux modèles fournis puis assemblez vos figurines en 3D."
+    },
+    {
+      icon: "🔌",
+      title: "Format Ergonomique & Alimentation USB",
+      desc: "Léger (~70 g), prise en main façon gros crayon parfaite pour les enfants, alimentation simple par câble USB 5V."
+    }
+  ],
+  specs: [
+    { label: "Technologie", value: "Extrusion basse température spéciale filaments PCL 1,75 mm (sans odeur)" },
+    { label: "Alimentation", value: "USB 5V / 2A (câble inclus, compatible prise murale ou batterie externe)" },
+    { label: "Contenu du Coffret", value: "1 stylo 3D rose pastel + câble USB + bobines filaments PCL + tapis transparent + pochoirs DIY" },
+    { label: "Dimensions du Stylo", value: "15 × 4 × 3,5 cm • Poids ultra-léger ~70 g" },
+    { label: "Âge Recommandé", value: "Dès 6 ans • Coffret cadeau prêt à offrir (20 × 20 × 5 cm, ~400 g)" }
+  ],
+  offers: [
+    {
+      id: "solo",
+      name: "1 Coffret Complet Stylo 3D Pointe Froide + Filaments & Pochoirs",
+      badge: "Offre Spéciale Noël -50%",
+      popular: false,
+      quantity: 1,
+      price_cents: 1990,
+      compare_price_cents: 3990,
+      savings_text: "Économisez 20,00 €"
+    },
+    {
+      id: "duo",
+      name: "Pack Duo Fratrie (2 Coffrets Complets Stylo 3D)",
+      badge: "LE PLUS POPULAIRE",
+      popular: true,
+      quantity: 2,
+      price_cents: 3490,
+      compare_price_cents: 7980,
+      savings_text: "Économisez 44,90 € • 17,45 € / coffret"
+    }
+  ],
+  variants: [
+    { id: "rose-pastel", name: "Rose Pastel & Blanc (Kit Complet)", color_code: "#f472b6" }
+  ],
+  faqs: [
+    {
+      q: "Y a-t-il un risque de brûlure pour un enfant ?",
+      a: "Non, ce modèle utilise exclusivement des filaments PCL à très basse température de fusion, spécialement conçus pour la sécurité des enfants dès 6 ans."
+    },
+    {
+      q: "Tout est-il fourni pour commencer immédiatement le matin de Noël ?",
+      a: "Oui ! Le coffret inclut le stylo 3D, le câble USB, les recharges de filaments PCL colorés, le tapis de dessin transparent et les pochoirs DIY."
+    }
+  ]
+};
+
 export const THE_PRODUCTS: Record<string, Product> = {
   "the-product-01": THE_PRODUCT,
   "the-product-02": THE_PRODUCT_02,
@@ -1006,5 +1100,6 @@ export const THE_PRODUCTS: Record<string, Product> = {
   "the-product-07": THE_PRODUCT_07,
   "the-product-08": THE_PRODUCT_08,
   "the-product-09": THE_PRODUCT_09,
+  "the-product-10": THE_PRODUCT_10,
 };
 
