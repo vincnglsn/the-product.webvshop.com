@@ -793,6 +793,115 @@ export const THE_PRODUCT_07: Product = {
   ]
 };
 
+export const THE_PRODUCT_08: Product = {
+  id: "the-product-08",
+  slug: "feutres-gonflants-magiques-3d-popcorn-lot-12",
+  name: "Feutres Magiques Gonflants 3D « Puffy Pens » — Effet Popcorn à la Chaleur (Lot de 12)",
+  subtitle: "The Product #08 • Accessoires Malins • Dessinez, chauffez au sèche-cheveux et regardez vos dessins gonfler en 3D.",
+  badge: "⭐ THE PRODUCT #08 • ACCESSOIRES MALINS • VIRAL TIKTOK NOËL",
+  rating: 4.94,
+  reviews_count: 1920,
+  sales_count: "4 600+ coffrets vendus",
+  currency: "EUR",
+  price_cents: 1190,
+  compare_price_cents: 2490,
+  in_stock: true,
+  image_url: "/the-product/images/the-product-08-main.jpg",
+  images: [
+    "/the-product/images/the-product-08-main.jpg",
+    "/the-product/images/the-product-08-02.jpg",
+    "/the-product/images/the-product-08-03.jpg",
+    "/the-product/images/the-product-08-04.jpg",
+    "/the-product/images/the-product-08-05.jpg"
+  ],
+  video_hook_title: "Dessinez, passez un coup de sèche-cheveux… et regardez vos dessins prendre vie en relief 3D velouté !",
+  highlights: [
+    "Effet Popcorn 3D Magique à la Chaleur : Un simple passage au sèche-cheveux fait gonfler l'encre en mousse douce et texturée en quelques secondes.",
+    "Coffret Complet 12 Couleurs Vibrantes : Rose vif, rose pastel, pêche, rouge, orange, jaune, vert clair, vert émeraude, bleu ciel, bleu roi, bleu nuit et violet.",
+    "Activité Créative Multi-Surfaces : Fonctionne sur papier épais, cartes de vœux, carton, bois, tissu et verre pour des créations uniques.",
+    "Idée Cadeau Parfaite Enfants & DIY : Occupe les enfants loin des écrans tout en développant leur créativité (Noël, anniversaires, ateliers manuels)."
+  ],
+  features: [
+    {
+      icon: "✨",
+      title: "Encre Thermo-Gonflante 3D",
+      desc: "Tracez vos motifs normalement puis chauffez 20 à 40 secondes avec un sèche-cheveux classique : le dessin gonfle instantanément en relief velouté effet popcorn."
+    },
+    {
+      icon: "🎨",
+      title: "Palette 12 Couleurs Éclatantes",
+      desc: "Un assortiment complet de 12 teintes lumineuses et pastel avec corps ergonomique facile à presser pour les petites comme les grandes mains."
+    },
+    {
+      icon: "🖌️",
+      title: "Multi-Supports & Loisirs Créatifs",
+      desc: "Créez des cartes d'anniversaire en relief, des marque-pages, des décorations de Noël, des dessins de licornes, robots ou posters personnalisés."
+    },
+    {
+      icon: "🎁",
+      title: "Prêt à Offrir dès 5 Ans",
+      desc: "Livré dans un étui organisé anti-fuites. L'activité créative coup de cœur qui fascine aussi bien les enfants que les adultes amateurs de DIY."
+    }
+  ],
+  specs: [
+    { label: "Contenu du Coffret", value: "12 feutres gonflants magiques 3D couleurs assorties" },
+    { label: "Activation", value: "Sèche-cheveux domestique classique (air chaud à ~10 cm pendant 20-40 sec)" },
+    { label: "Supports Compatibles", value: "Papier dessin, carton, cartes de vœux, bois, tissu, verre" },
+    { label: "Dimensions d'un Feutre", value: "Longueur env. 13,5 cm • Prise en main souple ergonomique" },
+    { label: "Poids du Coffret", value: "Env. 210 g (Format compact 17,5 × 14 × 2 cm)" },
+    { label: "Âge Recommandé", value: "À partir de 5 ans (utilisation du sèche-cheveux sous surveillance d'un adulte)" }
+  ],
+  offers: [
+    {
+      id: "solo",
+      name: "1 Coffret Découverte (12 Feutres 3D)",
+      badge: "Offre Flash Noël -52%",
+      popular: false,
+      quantity: 1,
+      price_cents: 1190,
+      compare_price_cents: 2490,
+      savings_text: "Économisez 13,00 €"
+    },
+    {
+      id: "duo",
+      name: "Pack Duo Créatif (2 Coffrets = 24 Feutres)",
+      badge: "LE PLUS POPULAIRE (Fratrie / Cadeau)",
+      popular: true,
+      quantity: 2,
+      price_cents: 1990,
+      compare_price_cents: 4980,
+      savings_text: "Économisez 29,90 € • 9,95 € / coffret"
+    },
+    {
+      id: "trio",
+      name: "Pack Famille & Atelier (3 Coffrets = 36 Feutres)",
+      badge: "MEILLEUR PRIX / COFFRET",
+      popular: false,
+      quantity: 3,
+      price_cents: 2690,
+      compare_price_cents: 7470,
+      savings_text: "Économisez 47,80 € • 8,97 € / coffret"
+    }
+  ],
+  variants: [
+    { id: "arc-en-ciel-12", name: "Coffret 12 Couleurs Arc-en-Ciel & Pastel", color_code: "#ec4899" }
+  ],
+  faqs: [
+    {
+      q: "Faut-il un appareil spécial pour faire gonfler les dessins ?",
+      a: "Non, un simple sèche-cheveux domestique suffit ! Chauffez le dessin à une dizaine de centimètres pendant 20 à 40 secondes pour voir l'encre gonfler en relief 3D."
+    },
+    {
+      q: "Quel type de papier utiliser pour le meilleur résultat ?",
+      a: "Tout papier à dessin classique ou papier cartonné (120g à 250g) fonctionne parfaitement et évite que la feuille ne gondole sous la chaleur."
+    },
+    {
+      q: "L'encre est-elle sûre pour les enfants ?",
+      a: "Oui, la formule est à base d'eau non toxique et sans odeur forte. L'étape du sèche-cheveux est recommandée sous la supervision d'un adulte pour les plus jeunes."
+    }
+  ]
+};
+
 export const THE_PRODUCTS: Record<string, Product> = {
   "the-product-01": THE_PRODUCT,
   "the-product-02": THE_PRODUCT_02,
@@ -801,5 +910,6 @@ export const THE_PRODUCTS: Record<string, Product> = {
   "the-product-05": THE_PRODUCT_05,
   "the-product-06": THE_PRODUCT_06,
   "the-product-07": THE_PRODUCT_07,
+  "the-product-08": THE_PRODUCT_08,
 };
 
