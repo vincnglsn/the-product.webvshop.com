@@ -28,6 +28,13 @@ export async function POST(request: NextRequest) {
       });
       if (priceRes.ok) {
         const pData = await priceRes.json();
+        if (Array.isArray(pData?.deleted) && pData.deleted.includes(currentProduct.slug)) {
+          return NextResponse.json({ error: "Ce produit n'est plus disponible." }, { status: 404 });
+        }
+        const liveOv = pData?.products?.[currentProduct.slug];
+        if (liveOv && liveOv.in_stock === false) {
+          return NextResponse.json({ error: "Ce produit est temporairement indisponible." }, { status: 404 });
+        }
         if (pData?.prices?.[currentProduct.slug] && typeof pData.prices[currentProduct.slug] === "number") {
           unitAmount = pData.prices[currentProduct.slug];
         }
@@ -52,7 +59,7 @@ export async function POST(request: NextRequest) {
             variant: selectedVariant.id,
             quantity: String(selectedOffer.quantity),
           },
-          images: [currentProduct.image_url],
+          images: [new URL(currentProduct.image_url, SITE.url).toString()],
         },
       },
     },
