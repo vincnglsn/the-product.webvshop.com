@@ -146,7 +146,7 @@ export const THE_PRODUCT: Product = {
     },
     {
       q: "Quelle est la durée de livraison ?",
-      a: "Toutes les commandes sont expédiées sous 24 à 48h ouvrées avec numéro de suivi postal transmis par email. La livraison s'effectue en 5 à 10 jours ouvrés en France, Belgique, Suisse et Luxembourg."
+      a: "Toutes les commandes sont expédiées sous 24 à 48h ouvrées avec numéro de suivi postal transmis par email. La livraison s'effectue en 5 à 10 jours ouvrés en France."
     },
     {
       q: "Que se passe-t-il si je ne suis pas satisfait ?",

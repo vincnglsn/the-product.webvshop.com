@@ -6,7 +6,7 @@ export const SITE = {
   theme: "Le N°1 des tendances sélectionné et testé pour vous",
   url: "https://webvshop.com/the-product",
   email: "contact@webvshop.com",
-  countries: ["FR", "BE", "CH", "LU"] as const,
+  countries: ["FR"] as const,
   deliveryDays: { min: 5, max: 10 },
   returnDays: 14,
   responseTime: "24h ouvrées",

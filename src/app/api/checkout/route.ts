@@ -79,7 +79,7 @@ export async function POST(request: NextRequest) {
       line_items: lineItems,
       success_url: `${origin}/commande/succes?session_id={CHECKOUT_SESSION_ID}`,
       cancel_url: `${origin}`,
-      shipping_address_collection: { allowed_countries: ["FR", "BE", "CH", "LU"] },
+      shipping_address_collection: { allowed_countries: ["FR"] },
       phone_number_collection: { enabled: true },
       metadata: {
         site: SITE.id,

@@ -28,7 +28,7 @@ export default function CGVPage() {
           <section>
             <h2 className="text-base font-bold text-white mb-2">3. Livraison et Délais</h2>
             <p>
-              Les commandes sont expédiées sous 24 à 48 heures ouvrées. Le délai indicatif de livraison en France métropolitaine, Belgique, Suisse et Luxembourg est de {SITE.deliveryDays.min} à {SITE.deliveryDays.max} jours ouvrés. Un numéro de suivi postal est communiqué automatiquement dès l&apos;expédition.
+              Les commandes sont expédiées sous 24 à 48 heures ouvrées. Le délai indicatif de livraison en France est de {SITE.deliveryDays.min} à {SITE.deliveryDays.max} jours ouvrés. Un numéro de suivi postal est communiqué automatiquement dès l&apos;expédition.
             </p>
           </section>
 
