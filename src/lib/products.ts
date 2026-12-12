@@ -1093,15 +1093,15 @@ export const THE_PRODUCT_10: Product = {
 export const THE_PRODUCT_11: Product = {
   id: "the-product-11",
   slug: "mini-appareil-photo-retro-ccd-ecran-rabattable",
-  name: "Mini Appareil Photo Rétro CCD Écran Rabattable — Kit Complet",
+  name: "Mini Appareil Photo Rétro Écran Rabattable — 32 Go",
   subtitle: "The Product #11 • Accessoires Malins • Le mini appareil photo vintage Y2K qui prend de vraies photos.",
   badge: "⭐ THE PRODUCT #11 • ACCESSOIRES MALINS • VIRAL TIKTOK",
   rating: 4.8,
   reviews_count: 412,
   sales_count: "Nouveauté tendance Y2K",
   currency: "EUR",
-  price_cents: 3990,
-  compare_price_cents: 7490,
+  price_cents: 3290,
+  compare_price_cents: 5990,
   in_stock: true,
   image_url: "/the-product/images/the-product-11-main.jpg",
   images: [
@@ -1115,14 +1115,14 @@ export const THE_PRODUCT_11: Product = {
   highlights: [
     "Écran rabattable à 180° : parfait pour les selfies et les vlogs.",
     "Flash ultra lumineux pour les photos de nuit.",
-    "Kit complet livré : carte mémoire 32 Go, lecteur de carte, adaptateur USB-C, câble, dragonne et porte-clés.",
-    "Boîtier compact en ABS, format de poche : 10,5 x 8,1 x 3,6 cm."
+    "Livré avec une carte mémoire 32 Go et une chaîne porte-clés : prêt à photographier dès la réception.",
+    "Format porte-clés ultra compact, écran 1,47 pouce, vidéo 720p, batterie 180 mAh."
   ],
   features: [
     {
       icon: "📸",
       title: "Look Vintage Y2K",
-      desc: "Le rendu CCD rétro qui fait le buzz : des photos au grain nostalgique, comme sorties des années 2000."
+      desc: "Le look rétro qui fait le buzz : des photos au grain nostalgique, comme sorties des années 2000."
     },
     {
       icon: "🤳",
@@ -1132,53 +1132,55 @@ export const THE_PRODUCT_11: Product = {
     {
       icon: "⚡",
       title: "Flash Intégré",
-      desc: "Un flash puissant pour les soirées et les photos de nuit."
+      desc: "Un flash intégré pour les soirées et les photos de nuit."
     },
     {
       icon: "🎁",
       title: "Kit Prêt à Offrir",
-      desc: "Carte mémoire 32 Go, lecteur de carte, adaptateur USB-C, câble, dragonne et porte-clés : tout est inclus dans la boîte."
+      desc: "Livré avec sa carte mémoire 32 Go et sa chaîne porte-clés : il suffit de l'allumer."
     }
   ],
   specs: [
-    { label: "Matériau", value: "ABS" },
-    { label: "Dimensions", value: "10,5 x 8,1 x 3,6 cm" },
-    { label: "Écran", value: "Écran HD rabattable à 180°" },
-    { label: "Contenu du kit", value: "Appareil photo, carte mémoire 32 Go, lecteur de carte, adaptateur USB-C, câble de données, dragonne, porte-clés" },
-    { label: "Livraison", value: "France, 12 à 20 jours ouvrés" }
+    { label: "Écran", value: "1,47 pouce, rabattable à 180°" },
+    { label: "Vidéo / Photo", value: "720p (1280 x 720)" },
+    { label: "Batterie", value: "180 mAh" },
+    { label: "Contenu", value: "Appareil photo, carte mémoire 32 Go, chaîne porte-clés" },
+    { label: "Livraison", value: "France, 6 à 17 jours ouvrés" }
   ],
   offers: [
     {
       id: "solo",
-      name: "1 Mini Appareil Photo Rétro — Kit Complet",
+      name: "1 Mini Appareil Photo Rétro — 32 Go",
       badge: "Offre Découverte",
       popular: true,
       quantity: 1,
-      price_cents: 3990,
-      compare_price_cents: 7490,
-      savings_text: "Économisez 35,00 € (-47%)"
+      price_cents: 3290,
+      compare_price_cents: 5990,
+      savings_text: "Économisez 27,00 € (-45%)"
     }
   ],
   variants: [
     { id: "noir", name: "Noir", color_code: "#1e293b" },
-    { id: "rose", name: "Rose", color_code: "#f9a8d4" },
-    { id: "orange", name: "Orange", color_code: "#ea580c" },
     { id: "marron", name: "Marron", color_code: "#92400e" },
     { id: "blanc", name: "Blanc", color_code: "#f8fafc" },
-    { id: "bleu", name: "Bleu", color_code: "#3b82f6" }
+    { id: "rose", name: "Rose", color_code: "#f9a8d4" },
+    { id: "bleu", name: "Bleu", color_code: "#3b82f6" },
+    { id: "vert", name: "Vert", color_code: "#4ade80" },
+    { id: "jaune", name: "Jaune", color_code: "#facc15" },
+    { id: "violet", name: "Violet", color_code: "#a78bfa" }
   ],
   faqs: [
     {
       q: "Les photos sont-elles de bonne qualité ?",
-      a: "C'est un appareil compact au rendu volontairement vintage : l'image a le grain des appareils CCD des années 2000. Il ne remplace pas un smartphone récent."
+      a: "C'est un appareil compact au rendu volontairement vintage : l'image a le grain des appareils compacts des années 2000. Il ne remplace pas un smartphone récent."
     },
     {
       q: "Comment récupérer mes photos ?",
-      a: "Retirez la carte mémoire et glissez-la dans le lecteur de carte fourni, ou branchez l'appareil avec le câble USB-C à votre téléphone ou ordinateur."
+      a: "Retirez la carte mémoire et lisez-la avec un lecteur de carte, ou branchez l'appareil en USB à votre ordinateur."
     },
     {
       q: "Quel est le délai de livraison ?",
-      a: "Comptez 12 à 20 jours ouvrés pour une livraison en France, avec numéro de suivi."
+      a: "Comptez 6 à 17 jours ouvrés pour une livraison en France, avec numéro de suivi."
     }
   ]
 };
