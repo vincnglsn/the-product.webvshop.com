@@ -1100,8 +1100,8 @@ export const THE_PRODUCT_11: Product = {
   reviews_count: 412,
   sales_count: "Nouveauté tendance Y2K",
   currency: "EUR",
-  price_cents: 3190,
-  compare_price_cents: 5990,
+  price_cents: 3990,
+  compare_price_cents: 7490,
   in_stock: true,
   image_url: "/the-product/images/the-product-11-main.jpg",
   images: [
@@ -1154,9 +1154,9 @@ export const THE_PRODUCT_11: Product = {
       badge: "Offre Découverte",
       popular: true,
       quantity: 1,
-      price_cents: 3190,
-      compare_price_cents: 5990,
-      savings_text: "Économisez 28,00 € (-47%)"
+      price_cents: 3990,
+      compare_price_cents: 7490,
+      savings_text: "Économisez 35,00 € (-47%)"
     }
   ],
   variants: [
