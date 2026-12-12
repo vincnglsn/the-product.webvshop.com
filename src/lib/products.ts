@@ -1090,6 +1090,99 @@ export const THE_PRODUCT_10: Product = {
   ]
 };
 
+export const THE_PRODUCT_11: Product = {
+  id: "the-product-11",
+  slug: "mini-appareil-photo-retro-ccd-ecran-rabattable",
+  name: "Mini Appareil Photo Rétro CCD Écran Rabattable — Kit Complet",
+  subtitle: "The Product #11 • Accessoires Malins • Le mini appareil photo vintage Y2K qui prend de vraies photos.",
+  badge: "⭐ THE PRODUCT #11 • ACCESSOIRES MALINS • VIRAL TIKTOK",
+  rating: 4.8,
+  reviews_count: 412,
+  sales_count: "Nouveauté tendance Y2K",
+  currency: "EUR",
+  price_cents: 3190,
+  compare_price_cents: 5990,
+  in_stock: true,
+  image_url: "/the-product/images/the-product-11-main.jpg",
+  images: [
+    "/the-product/images/the-product-11-main.jpg",
+    "/the-product/images/the-product-11-02.jpg",
+    "/the-product/images/the-product-11-03.jpg",
+    "/the-product/images/the-product-11-04.jpg",
+    "/the-product/images/the-product-11-05.jpg"
+  ],
+  video_hook_title: "Plus petit qu'un briquet, il prend de vraies photos au style vintage.",
+  highlights: [
+    "Écran rabattable à 180° : parfait pour les selfies et les vlogs.",
+    "Flash ultra lumineux pour les photos de nuit.",
+    "Kit complet livré : carte mémoire 32 Go, lecteur de carte, adaptateur USB-C, câble, dragonne et porte-clés.",
+    "Boîtier compact en ABS, format de poche : 10,5 x 8,1 x 3,6 cm."
+  ],
+  features: [
+    {
+      icon: "📸",
+      title: "Look Vintage Y2K",
+      desc: "Le rendu CCD rétro qui fait le buzz : des photos au grain nostalgique, comme sorties des années 2000."
+    },
+    {
+      icon: "🤳",
+      title: "Écran Rabattable Selfie",
+      desc: "L'écran se retourne pour vous voir en direct, idéal pour les selfies, les vlogs et les photos de groupe."
+    },
+    {
+      icon: "⚡",
+      title: "Flash Intégré",
+      desc: "Un flash puissant pour les soirées et les photos de nuit."
+    },
+    {
+      icon: "🎁",
+      title: "Kit Prêt à Offrir",
+      desc: "Carte mémoire 32 Go, lecteur de carte, adaptateur USB-C, câble, dragonne et porte-clés : tout est inclus dans la boîte."
+    }
+  ],
+  specs: [
+    { label: "Matériau", value: "ABS" },
+    { label: "Dimensions", value: "10,5 x 8,1 x 3,6 cm" },
+    { label: "Écran", value: "Écran HD rabattable à 180°" },
+    { label: "Contenu du kit", value: "Appareil photo, carte mémoire 32 Go, lecteur de carte, adaptateur USB-C, câble de données, dragonne, porte-clés" },
+    { label: "Livraison", value: "France, 12 à 20 jours ouvrés" }
+  ],
+  offers: [
+    {
+      id: "solo",
+      name: "1 Mini Appareil Photo Rétro — Kit Complet",
+      badge: "Offre Découverte",
+      popular: true,
+      quantity: 1,
+      price_cents: 3190,
+      compare_price_cents: 5990,
+      savings_text: "Économisez 28,00 € (-47%)"
+    }
+  ],
+  variants: [
+    { id: "noir", name: "Noir", color_code: "#1e293b" },
+    { id: "rose", name: "Rose", color_code: "#f9a8d4" },
+    { id: "orange", name: "Orange", color_code: "#ea580c" },
+    { id: "marron", name: "Marron", color_code: "#92400e" },
+    { id: "blanc", name: "Blanc", color_code: "#f8fafc" },
+    { id: "bleu", name: "Bleu", color_code: "#3b82f6" }
+  ],
+  faqs: [
+    {
+      q: "Les photos sont-elles de bonne qualité ?",
+      a: "C'est un appareil compact au rendu volontairement vintage : l'image a le grain des appareils CCD des années 2000. Il ne remplace pas un smartphone récent."
+    },
+    {
+      q: "Comment récupérer mes photos ?",
+      a: "Retirez la carte mémoire et glissez-la dans le lecteur de carte fourni, ou branchez l'appareil avec le câble USB-C à votre téléphone ou ordinateur."
+    },
+    {
+      q: "Quel est le délai de livraison ?",
+      a: "Comptez 12 à 20 jours ouvrés pour une livraison en France, avec numéro de suivi."
+    }
+  ]
+};
+
 export const THE_PRODUCTS: Record<string, Product> = {
   "the-product-01": THE_PRODUCT,
   "the-product-02": THE_PRODUCT_02,
@@ -1101,5 +1194,6 @@ export const THE_PRODUCTS: Record<string, Product> = {
   "the-product-08": THE_PRODUCT_08,
   "the-product-09": THE_PRODUCT_09,
   "the-product-10": THE_PRODUCT_10,
+  "the-product-11": THE_PRODUCT_11,
 };
 
