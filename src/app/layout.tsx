@@ -3,6 +3,7 @@ import { Plus_Jakarta_Sans, Space_Grotesk } from "next/font/google";
 import { Analytics } from "@vercel/analytics/react";
 import "./globals.css";
 import { SITE } from "@/lib/site";
+import { ChatWidget } from "@/components/ChatWidget";
 
 const plusJakartaSans = Plus_Jakarta_Sans({
   variable: "--font-sans",
@@ -55,6 +56,7 @@ export default function RootLayout({
           <div className="glow-3" />
         </div>
         {children}
+        <ChatWidget />
         <Analytics />
       </body>
     </html>
