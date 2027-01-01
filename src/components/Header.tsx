@@ -35,6 +35,13 @@ export function Header() {
             <span aria-hidden="true" className="text-[#00d2ff]">←</span>
             <span>Accueil WebVShop</span>
           </a>
+          <a
+            href="https://webvshop.com/compte/"
+            className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/[0.04] px-3 py-1.5 text-xs font-semibold text-gray-200 transition hover:border-cyan-400/50 hover:bg-cyan-500/10 hover:text-white whitespace-nowrap"
+            title="Accéder à mon compte, mes achats et mon Pass Lire & Écouter"
+          >
+            <span>Mon compte</span>
+          </a>
         </div>
 
         {/* Accès rapide écosystème WebVShop */}
