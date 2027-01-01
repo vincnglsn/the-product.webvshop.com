@@ -1,7 +1,20 @@
+"use client";
+
 import Link from "next/link";
+import { useEffect, useState } from "react";
 import { SITE } from "@/lib/site";
 
 export function Header() {
+  const [loggedIn, setLoggedIn] = useState(false);
+
+  useEffect(() => {
+    fetch("/api/auth/me", { credentials: "same-origin" })
+      .then((r) => {
+        if (r.ok) setLoggedIn(true);
+      })
+      .catch(() => {});
+  }, []);
+
   return (
     <header className="sticky top-0 z-50 backdrop-blur-xl bg-[#07090e]/85 border-b border-white/10 transition-all">
       {/* Barre d'urgence & promo */}
@@ -37,10 +50,21 @@ export function Header() {
           </a>
           <a
             href="https://webvshop.com/compte/"
-            className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/[0.04] px-3 py-1.5 text-xs font-semibold text-gray-200 transition hover:border-cyan-400/50 hover:bg-cyan-500/10 hover:text-white whitespace-nowrap"
-            title="Accéder à mon compte, mes achats et mon Pass Lire & Écouter"
+            className={
+              loggedIn
+                ? "inline-flex items-center gap-1.5 rounded-full border border-emerald-400/55 bg-emerald-500/15 px-3 py-1.5 text-xs font-bold text-emerald-100 transition hover:bg-emerald-500/25 whitespace-nowrap"
+                : "inline-flex items-center gap-1.5 rounded-full border border-rose-500/55 bg-rose-500/15 px-3 py-1.5 text-xs font-bold text-white transition hover:bg-rose-500/25 whitespace-nowrap"
+            }
+            title="Se connecter ou accéder à mon compte, mes achats et mon Pass Lire & Écouter"
           >
-            <span>Mon compte</span>
+            {loggedIn ? (
+              <>
+                <span aria-hidden="true" className="inline-block h-1.5 w-1.5 rounded-full bg-emerald-400" />
+                <span>Mon compte</span>
+              </>
+            ) : (
+              <span>👤 Connexion</span>
+            )}
           </a>
         </div>
 
