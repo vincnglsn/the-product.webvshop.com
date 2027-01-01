@@ -48,6 +48,16 @@ export function Header() {
             <span aria-hidden="true" className="text-[#00d2ff]">←</span>
             <span>Accueil WebVShop</span>
           </a>
+        </div>
+
+        {/* Accès rapide écosystème WebVShop + Connexion en haut à droite */}
+        <div className="flex items-center gap-2.5 sm:gap-3">
+          <a
+            href="https://webvshop.com"
+            className="hidden sm:inline-flex items-center gap-1 text-xs text-gray-400 hover:text-white transition-colors py-1.5 px-3 rounded-lg border border-white/10 hover:border-white/20"
+          >
+            <span>← Écosystème WebVShop</span>
+          </a>
           <a
             href="https://webvshop.com/compte/"
             className={
@@ -65,16 +75,6 @@ export function Header() {
             ) : (
               <span>👤 Connexion</span>
             )}
-          </a>
-        </div>
-
-        {/* Accès rapide écosystème WebVShop */}
-        <div className="flex items-center gap-3">
-          <a
-            href="https://webvshop.com"
-            className="hidden sm:inline-flex items-center gap-1 text-xs text-gray-400 hover:text-white transition-colors py-1.5 px-3 rounded-lg border border-white/10 hover:border-white/20"
-          >
-            <span>← Écosystème WebVShop</span>
           </a>
           <a
             href="#commander"
